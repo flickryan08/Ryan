@@ -1,277 +1,277 @@
 year,params,train_sharpe,strategy
-2004,{'ticker': 'SPY'},0.6543801758323663,Buy & hold SPY
-2005,{'ticker': 'SPY'},0.6653917346417593,Buy & hold SPY
-2006,{'ticker': 'SPY'},0.6535231180545714,Buy & hold SPY
-2007,{'ticker': 'SPY'},0.6859750648162869,Buy & hold SPY
-2008,{'ticker': 'SPY'},0.6675447746500606,Buy & hold SPY
-2009,{'ticker': 'SPY'},0.4241990275174716,Buy & hold SPY
-2010,{'ticker': 'SPY'},0.47077514316708413,Buy & hold SPY
-2011,{'ticker': 'SPY'},0.4910552814942936,Buy & hold SPY
-2012,{'ticker': 'SPY'},0.47241073236909864,Buy & hold SPY
-2013,{'ticker': 'SPY'},0.49097936289350924,Buy & hold SPY
-2014,{'ticker': 'SPY'},0.5399780216814214,Buy & hold SPY
-2015,{'ticker': 'SPY'},0.5551205553986476,Buy & hold SPY
-2016,{'ticker': 'SPY'},0.5403231145448527,Buy & hold SPY
-2017,{'ticker': 'SPY'},0.5507574641280051,Buy & hold SPY
-2018,{'ticker': 'SPY'},0.5816831612350081,Buy & hold SPY
-2019,{'ticker': 'SPY'},0.5538432164558711,Buy & hold SPY
-2020,{'ticker': 'SPY'},0.5960996124796246,Buy & hold SPY
-2021,{'ticker': 'SPY'},0.594072975233657,Buy & hold SPY
-2022,{'ticker': 'SPY'},0.6271400501146824,Buy & hold SPY
-2023,{'ticker': 'SPY'},0.5690768608492903,Buy & hold SPY
-2024,{'ticker': 'SPY'},0.5971707566939721,Buy & hold SPY
-2025,{'ticker': 'SPY'},0.6224275539652694,Buy & hold SPY
-2026,{'ticker': 'SPY'},0.6325989170763007,Buy & hold SPY
-2004,{'ticker': 'QQQ'},0.09090200511144864,Buy & hold QQQ
-2005,{'ticker': 'QQQ'},0.13271403912541505,Buy & hold QQQ
-2006,{'ticker': 'QQQ'},0.13619764273396465,Buy & hold QQQ
-2007,{'ticker': 'QQQ'},0.15972319591879597,Buy & hold QQQ
-2008,{'ticker': 'QQQ'},0.21557797950336538,Buy & hold QQQ
-2009,{'ticker': 'QQQ'},0.06232770310062947,Buy & hold QQQ
-2010,{'ticker': 'QQQ'},0.19024081989258293,Buy & hold QQQ
-2011,{'ticker': 'QQQ'},0.23339796493445955,Buy & hold QQQ
-2012,{'ticker': 'QQQ'},0.23668059765922628,Buy & hold QQQ
-2013,{'ticker': 'QQQ'},0.2637948953656996,Buy & hold QQQ
-2014,{'ticker': 'QQQ'},0.3182813980272671,Buy & hold QQQ
-2015,{'ticker': 'QQQ'},0.3458617104072401,Buy & hold QQQ
-2016,{'ticker': 'QQQ'},0.35519874070638024,Buy & hold QQQ
-2017,{'ticker': 'QQQ'},0.3599283380144394,Buy & hold QQQ
-2018,{'ticker': 'QQQ'},0.4053172468911095,Buy & hold QQQ
-2019,{'ticker': 'QQQ'},0.39457551060202006,Buy & hold QQQ
-2020,{'ticker': 'QQQ'},0.4435663320415256,Buy & hold QQQ
-2021,{'ticker': 'QQQ'},0.4942601998211405,Buy & hold QQQ
-2022,{'ticker': 'QQQ'},0.5213134477603331,Buy & hold QQQ
-2023,{'ticker': 'QQQ'},0.4451092427468349,Buy & hold QQQ
-2024,{'ticker': 'QQQ'},0.5003403132942431,Buy & hold QQQ
-2025,{'ticker': 'QQQ'},0.5222984161016363,Buy & hold QQQ
-2026,{'ticker': 'QQQ'},0.5361437912680357,Buy & hold QQQ
-2004,"{'n': 200, 'band': 0.02}",0.8695927088324891,SPY 200d trend -> cash
-2005,"{'n': 200, 'band': 0.02}",0.8117411455257171,SPY 200d trend -> cash
-2006,"{'n': 200, 'band': 0.02}",0.7595008883815246,SPY 200d trend -> cash
-2007,"{'n': 200, 'band': 0.02}",0.7707020458991545,SPY 200d trend -> cash
-2008,"{'n': 250, 'band': 0.02}",0.7034505167016031,SPY 200d trend -> cash
-2009,"{'n': 250, 'band': 0.02}",0.6682539945932352,SPY 200d trend -> cash
-2010,"{'n': 200, 'band': 0.02}",0.7114387355740709,SPY 200d trend -> cash
-2011,"{'n': 200, 'band': 0.02}",0.6976411059411568,SPY 200d trend -> cash
-2012,"{'n': 200, 'band': 0.02}",0.6712731217147166,SPY 200d trend -> cash
-2013,"{'n': 200, 'band': 0.02}",0.6832437097226857,SPY 200d trend -> cash
-2014,"{'n': 200, 'band': 0.02}",0.6969111636843832,SPY 200d trend -> cash
-2015,"{'n': 200, 'band': 0.02}",0.6926453586442863,SPY 200d trend -> cash
-2016,"{'n': 200, 'band': 0.02}",0.6161066763449209,SPY 200d trend -> cash
-2017,"{'n': 200, 'band': 0.02}",0.6315599393280974,SPY 200d trend -> cash
-2018,"{'n': 200, 'band': 0.02}",0.68484138722003,SPY 200d trend -> cash
-2019,"{'n': 200, 'band': 0.02}",0.6618388282047476,SPY 200d trend -> cash
-2020,"{'n': 200, 'band': 0.02}",0.6885228231250753,SPY 200d trend -> cash
-2021,"{'n': 200, 'band': 0.02}",0.6472938382770692,SPY 200d trend -> cash
-2022,"{'n': 200, 'band': 0.02}",0.6994232793604769,SPY 200d trend -> cash
-2023,"{'n': 200, 'band': 0.02}",0.6272777405073312,SPY 200d trend -> cash
-2024,"{'n': 200, 'band': 0.02}",0.6434157702385646,SPY 200d trend -> cash
-2025,"{'n': 200, 'band': 0.02}",0.6837305589516383,SPY 200d trend -> cash
-2026,"{'n': 200, 'band': 0.02}",0.6959282785076649,SPY 200d trend -> cash
-2004,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.9195484111260418,SPY 200d trend -> TLT
-2005,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8724145748572315,SPY 200d trend -> TLT
-2006,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8132384173985283,SPY 200d trend -> TLT
-2007,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8324592252132905,SPY 200d trend -> TLT
-2008,"{'n': 250, 'band': 0.02, 'alt': 'TLT'}",0.7641430195911072,SPY 200d trend -> TLT
-2009,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8441955063094166,SPY 200d trend -> TLT
-2010,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7416112173675286,SPY 200d trend -> TLT
-2011,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7351412427976058,SPY 200d trend -> TLT
-2012,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7579385440149294,SPY 200d trend -> TLT
-2013,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7567506603483487,SPY 200d trend -> TLT
-2014,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7173424300459433,SPY 200d trend -> TLT
-2015,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6996589303084437,SPY 200d trend -> TLT
-2016,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6067494281907306,SPY 200d trend -> TLT
-2017,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6414138197868674,SPY 200d trend -> TLT
-2018,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6846169921904122,SPY 200d trend -> TLT
-2019,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6831639953071678,SPY 200d trend -> TLT
-2020,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.700067312273742,SPY 200d trend -> TLT
-2021,"{'n': 150, 'band': 0.02, 'alt': 'TLT'}",0.6519779063696177,SPY 200d trend -> TLT
-2022,"{'n': 150, 'band': 0.02, 'alt': 'TLT'}",0.6965632391438987,SPY 200d trend -> TLT
-2023,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.5361055442718843,SPY 200d trend -> TLT
-2024,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.5730611026608932,SPY 200d trend -> TLT
-2025,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6079875373934476,SPY 200d trend -> TLT
-2026,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.608875272313306,SPY 200d trend -> TLT
-2004,"{'entry': 10, 'exit_rule': 'sma5', 'trend': True}",1.0084124732078623,RSI(2) swing SPY
-2005,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9899033287275993,RSI(2) swing SPY
-2006,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9555707451486589,RSI(2) swing SPY
-2007,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9583969893243479,RSI(2) swing SPY
-2008,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9059767996361427,RSI(2) swing SPY
-2009,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8751534193919043,RSI(2) swing SPY
-2010,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8950535742833371,RSI(2) swing SPY
-2011,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8542092140704975,RSI(2) swing SPY
-2012,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6855441570721694,RSI(2) swing SPY
-2013,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6966943756755825,RSI(2) swing SPY
-2014,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6940866553369108,RSI(2) swing SPY
-2015,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6764906130129422,RSI(2) swing SPY
-2016,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6718833206710229,RSI(2) swing SPY
-2017,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6781325822522486,RSI(2) swing SPY
-2018,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.687708695667512,RSI(2) swing SPY
-2019,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.6115805323915553,RSI(2) swing SPY
-2020,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.5949004641350039,RSI(2) swing SPY
-2021,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.5864040599630124,RSI(2) swing SPY
-2022,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.6400511004291417,RSI(2) swing SPY
-2023,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.6127641559675705,RSI(2) swing SPY
-2024,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.6124735242455562,RSI(2) swing SPY
-2025,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.6474189457488924,RSI(2) swing SPY
-2026,"{'entry': 15, 'exit_rule': 'rsi70', 'trend': True}",0.6650073767485819,RSI(2) swing SPY
-2004,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.0466067629184557,RSI(2) swing QQQ
-2005,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9769985673267316,RSI(2) swing QQQ
-2006,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9327188729773855,RSI(2) swing QQQ
-2007,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8466233213271169,RSI(2) swing QQQ
-2008,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8172722992905386,RSI(2) swing QQQ
-2009,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9199223481657679,RSI(2) swing QQQ
-2010,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9186632163253462,RSI(2) swing QQQ
-2011,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9165166923269569,RSI(2) swing QQQ
-2012,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8919488373496991,RSI(2) swing QQQ
-2013,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8371653656646684,RSI(2) swing QQQ
-2014,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.806759344474254,RSI(2) swing QQQ
-2015,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8083386350096583,RSI(2) swing QQQ
-2016,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8018512413465689,RSI(2) swing QQQ
-2017,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7872666087089406,RSI(2) swing QQQ
-2018,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7754559538839121,RSI(2) swing QQQ
-2019,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7280020212484307,RSI(2) swing QQQ
-2020,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7377691706218226,RSI(2) swing QQQ
-2021,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7063514788836289,RSI(2) swing QQQ
-2022,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7099450263079676,RSI(2) swing QQQ
-2023,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7314473377445836,RSI(2) swing QQQ
-2024,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7253385442958172,RSI(2) swing QQQ
-2025,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7206775949476696,RSI(2) swing QQQ
-2026,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.7099891938274426,RSI(2) swing QQQ
-2004,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.9740569780057756,RSI(2) swing ETF basket
-2005,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.0881492891693925,RSI(2) swing ETF basket
-2006,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.0257201625617598,RSI(2) swing ETF basket
-2007,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.0770170742287175,RSI(2) swing ETF basket
-2008,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.9821870216063977,RSI(2) swing ETF basket
-2009,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8375389407545878,RSI(2) swing ETF basket
-2010,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8537742845669418,RSI(2) swing ETF basket
-2011,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8184366898370308,RSI(2) swing ETF basket
-2012,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.6993907835286453,RSI(2) swing ETF basket
-2013,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.7547489852725794,RSI(2) swing ETF basket
-2014,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.7692677075625786,RSI(2) swing ETF basket
-2015,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.7951322379962376,RSI(2) swing ETF basket
-2016,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.8054193637036778,RSI(2) swing ETF basket
-2017,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.7983400913739457,RSI(2) swing ETF basket
-2018,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.7733120207516992,RSI(2) swing ETF basket
-2019,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.731035628402731,RSI(2) swing ETF basket
-2020,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.7019217024203527,RSI(2) swing ETF basket
-2021,"{'entry': 5, 'slots': 2, 'exit_rule': 'sma5'}",0.6168178444243804,RSI(2) swing ETF basket
-2022,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.6322948369875844,RSI(2) swing ETF basket
-2023,"{'entry': 5, 'slots': 3, 'exit_rule': 'rsi70'}",0.5691057111316442,RSI(2) swing ETF basket
-2024,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.5650662982112767,RSI(2) swing ETF basket
-2025,"{'entry': 5, 'slots': 3, 'exit_rule': 'rsi70'}",0.583357942852414,RSI(2) swing ETF basket
-2026,"{'entry': 5, 'slots': 2, 'exit_rule': 'rsi70'}",0.5943815404847489,RSI(2) swing ETF basket
-2004,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7541808058589012,"Sector momentum (top3, 6m, trend filter)"
-2005,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7393657687504365,"Sector momentum (top3, 6m, trend filter)"
-2006,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7643064963023268,"Sector momentum (top3, 6m, trend filter)"
-2007,"{'lookback': 6, 'top': 3, 'trend_filter': True}",0.7613312119286916,"Sector momentum (top3, 6m, trend filter)"
-2008,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7744800800782792,"Sector momentum (top3, 6m, trend filter)"
-2009,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7309270334570065,"Sector momentum (top3, 6m, trend filter)"
-2010,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7942599529741303,"Sector momentum (top3, 6m, trend filter)"
-2011,"{'lookback': 6, 'top': 2, 'trend_filter': True}",0.7739683173042818,"Sector momentum (top3, 6m, trend filter)"
-2012,"{'lookback': 6, 'top': 1, 'trend_filter': True}",0.7267216094875493,"Sector momentum (top3, 6m, trend filter)"
-2013,"{'lookback': 6, 'top': 1, 'trend_filter': True}",0.7300020708037196,"Sector momentum (top3, 6m, trend filter)"
-2014,"{'lookback': 6, 'top': 1, 'trend_filter': True}",0.7393438118290921,"Sector momentum (top3, 6m, trend filter)"
-2015,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7232225150419587,"Sector momentum (top3, 6m, trend filter)"
-2016,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6609185178353076,"Sector momentum (top3, 6m, trend filter)"
-2017,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6621103116206842,"Sector momentum (top3, 6m, trend filter)"
-2018,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.718640628495375,"Sector momentum (top3, 6m, trend filter)"
-2019,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6801348649530776,"Sector momentum (top3, 6m, trend filter)"
-2020,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6726718616255427,"Sector momentum (top3, 6m, trend filter)"
-2021,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7019935230613701,"Sector momentum (top3, 6m, trend filter)"
-2022,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7484655107993777,"Sector momentum (top3, 6m, trend filter)"
-2023,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7006400963669953,"Sector momentum (top3, 6m, trend filter)"
-2024,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6606431739240044,"Sector momentum (top3, 6m, trend filter)"
-2025,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6861424011342765,"Sector momentum (top3, 6m, trend filter)"
-2026,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.6825064977282754,"Sector momentum (top3, 6m, trend filter)"
-2004,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.9108501813251434,Sector momentum -> TLT when risk-off
-2005,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.9550373321506664,Sector momentum -> TLT when risk-off
-2006,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.9875692264766904,Sector momentum -> TLT when risk-off
-2007,"{'lookback': 6, 'top': 3, 'alt': 'TLT'}",0.9351724953632851,Sector momentum -> TLT when risk-off
-2008,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.9348236759230385,Sector momentum -> TLT when risk-off
-2009,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",1.0444171528062403,Sector momentum -> TLT when risk-off
-2010,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.8544423535673958,Sector momentum -> TLT when risk-off
-2011,"{'lookback': 6, 'top': 2, 'alt': 'TLT'}",0.8696377406254245,Sector momentum -> TLT when risk-off
-2012,"{'lookback': 6, 'top': 1, 'alt': 'TLT'}",0.8570997601000436,Sector momentum -> TLT when risk-off
-2013,"{'lookback': 6, 'top': 1, 'alt': 'TLT'}",0.8462447382134276,Sector momentum -> TLT when risk-off
-2014,"{'lookback': 6, 'top': 1, 'alt': 'TLT'}",0.8106839723700098,Sector momentum -> TLT when risk-off
-2015,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7804979137303343,Sector momentum -> TLT when risk-off
-2016,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7245690433775703,Sector momentum -> TLT when risk-off
-2017,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7476371248455151,Sector momentum -> TLT when risk-off
-2018,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7895323402275383,Sector momentum -> TLT when risk-off
-2019,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7815342921132746,Sector momentum -> TLT when risk-off
-2020,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7660055693046459,Sector momentum -> TLT when risk-off
-2021,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7775402794576957,Sector momentum -> TLT when risk-off
-2022,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.8136456368410958,Sector momentum -> TLT when risk-off
-2023,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.6990255685167569,Sector momentum -> TLT when risk-off
-2024,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7006638676875618,Sector momentum -> TLT when risk-off
-2025,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7200073647711054,Sector momentum -> TLT when risk-off
-2026,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.6976746405643109,Sector momentum -> TLT when risk-off
+2004,{'ticker': 'SPY'},0.6544350167803464,Buy & hold SPY
+2005,{'ticker': 'SPY'},0.6654433432067448,Buy & hold SPY
+2006,{'ticker': 'SPY'},0.6535719962367219,Buy & hold SPY
+2007,{'ticker': 'SPY'},0.686021565915809,Buy & hold SPY
+2008,{'ticker': 'SPY'},0.6675883499109385,Buy & hold SPY
+2009,{'ticker': 'SPY'},0.42423462491965513,Buy & hold SPY
+2010,{'ticker': 'SPY'},0.4708077854560531,Buy & hold SPY
+2011,{'ticker': 'SPY'},0.49108626260502536,Buy & hold SPY
+2012,{'ticker': 'SPY'},0.4724398047869148,Buy & hold SPY
+2013,{'ticker': 'SPY'},0.49100740655241515,Buy & hold SPY
+2014,{'ticker': 'SPY'},0.5400063641871814,Buy & hold SPY
+2015,{'ticker': 'SPY'},0.555148021393182,Buy & hold SPY
+2016,{'ticker': 'SPY'},0.540349571252455,Buy & hold SPY
+2017,{'ticker': 'SPY'},0.550783093640341,Buy & hold SPY
+2018,{'ticker': 'SPY'},0.5817082064664815,Buy & hold SPY
+2019,{'ticker': 'SPY'},0.5538673554831914,Buy & hold SPY
+2020,{'ticker': 'SPY'},0.5961230894006574,Buy & hold SPY
+2021,{'ticker': 'SPY'},0.5940946879139654,Buy & hold SPY
+2022,{'ticker': 'SPY'},0.6271612048599714,Buy & hold SPY
+2023,{'ticker': 'SPY'},0.5690970770177752,Buy & hold SPY
+2024,{'ticker': 'SPY'},0.5971904894561428,Buy & hold SPY
+2025,{'ticker': 'SPY'},0.6224468371363178,Buy & hold SPY
+2026,{'ticker': 'SPY'},0.6326175935609962,Buy & hold SPY
+2004,{'ticker': 'QQQ'},0.09098014924620854,Buy & hold QQQ
+2005,{'ticker': 'QQQ'},0.13278404593555007,Buy & hold QQQ
+2006,{'ticker': 'QQQ'},0.13626173224680094,Buy & hold QQQ
+2007,{'ticker': 'QQQ'},0.1597823377991446,Buy & hold QQQ
+2008,{'ticker': 'QQQ'},0.2156328034325839,Buy & hold QQQ
+2009,{'ticker': 'QQQ'},0.062376077374813946,Buy & hold QQQ
+2010,{'ticker': 'QQQ'},0.19028570088359525,Buy & hold QQQ
+2011,{'ticker': 'QQQ'},0.2334402930250586,Buy & hold QQQ
+2012,{'ticker': 'QQQ'},0.2367204013443575,Buy & hold QQQ
+2013,{'ticker': 'QQQ'},0.26383292579992695,Buy & hold QQQ
+2014,{'ticker': 'QQQ'},0.31831898366109723,Buy & hold QQQ
+2015,{'ticker': 'QQQ'},0.3458978447405068,Buy & hold QQQ
+2016,{'ticker': 'QQQ'},0.35523339666235365,Buy & hold QQQ
+2017,{'ticker': 'QQQ'},0.3599617084319266,Buy & hold QQQ
+2018,{'ticker': 'QQQ'},0.40534960818115917,Buy & hold QQQ
+2019,{'ticker': 'QQQ'},0.3946065090738533,Buy & hold QQQ
+2020,{'ticker': 'QQQ'},0.44359632593682674,Buy & hold QQQ
+2021,{'ticker': 'QQQ'},0.4942883809570225,Buy & hold QQQ
+2022,{'ticker': 'QQQ'},0.5213407418994431,Buy & hold QQQ
+2023,{'ticker': 'QQQ'},0.44513518997275353,Buy & hold QQQ
+2024,{'ticker': 'QQQ'},0.5003655222862903,Buy & hold QQQ
+2025,{'ticker': 'QQQ'},0.5223229223313087,Buy & hold QQQ
+2026,{'ticker': 'QQQ'},0.5361675004028584,Buy & hold QQQ
+2004,"{'n': 200, 'band': 0.02}",0.9510040965416867,SPY 200d trend -> cash
+2005,"{'n': 200, 'band': 0.02}",0.889381257452172,SPY 200d trend -> cash
+2006,"{'n': 200, 'band': 0.02}",0.8339433905528902,SPY 200d trend -> cash
+2007,"{'n': 200, 'band': 0.02}",0.8464642512449769,SPY 200d trend -> cash
+2008,"{'n': 250, 'band': 0.02}",0.7691868231837814,SPY 200d trend -> cash
+2009,"{'n': 250, 'band': 0.02}",0.7414631480724038,SPY 200d trend -> cash
+2010,"{'n': 200, 'band': 0.02}",0.7878108439917973,SPY 200d trend -> cash
+2011,"{'n': 200, 'band': 0.02}",0.7693795771531472,SPY 200d trend -> cash
+2012,"{'n': 200, 'band': 0.02}",0.7396550999811757,SPY 200d trend -> cash
+2013,"{'n': 200, 'band': 0.02}",0.7479773413501521,SPY 200d trend -> cash
+2014,"{'n': 200, 'band': 0.02}",0.7598709601571837,SPY 200d trend -> cash
+2015,"{'n': 200, 'band': 0.02}",0.7528197366300672,SPY 200d trend -> cash
+2016,"{'n': 200, 'band': 0.02}",0.6734357068161365,SPY 200d trend -> cash
+2017,"{'n': 200, 'band': 0.02}",0.6869866908009036,SPY 200d trend -> cash
+2018,"{'n': 200, 'band': 0.02}",0.7387385444409258,SPY 200d trend -> cash
+2019,"{'n': 200, 'band': 0.02}",0.7145541820559146,SPY 200d trend -> cash
+2020,"{'n': 200, 'band': 0.02}",0.7405898353270242,SPY 200d trend -> cash
+2021,"{'n': 200, 'band': 0.02}",0.6968928558235242,SPY 200d trend -> cash
+2022,"{'n': 200, 'band': 0.02}",0.7471064591408767,SPY 200d trend -> cash
+2023,"{'n': 200, 'band': 0.02}",0.6769214924489734,SPY 200d trend -> cash
+2024,"{'n': 200, 'band': 0.02}",0.6924949966052774,SPY 200d trend -> cash
+2025,"{'n': 200, 'band': 0.02}",0.7311540392659183,SPY 200d trend -> cash
+2026,"{'n': 200, 'band': 0.02}",0.7438424639004358,SPY 200d trend -> cash
+2004,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.9910183173637477,SPY 200d trend -> TLT
+2005,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.938565712293446,SPY 200d trend -> TLT
+2006,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8750772025812061,SPY 200d trend -> TLT
+2007,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8908010248364115,SPY 200d trend -> TLT
+2008,"{'n': 250, 'band': 0.02, 'alt': 'TLT'}",0.8157100512755487,SPY 200d trend -> TLT
+2009,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.8932931685713879,SPY 200d trend -> TLT
+2010,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7861639228345418,SPY 200d trend -> TLT
+2011,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7765296343536843,SPY 200d trend -> TLT
+2012,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7959521731549029,SPY 200d trend -> TLT
+2013,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.792990470216859,SPY 200d trend -> TLT
+2014,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7519377954318558,SPY 200d trend -> TLT
+2015,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7328718263929443,SPY 200d trend -> TLT
+2016,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6383765661054086,SPY 200d trend -> TLT
+2017,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6718988523658467,SPY 200d trend -> TLT
+2018,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7143204740395215,SPY 200d trend -> TLT
+2019,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7116727340513557,SPY 200d trend -> TLT
+2020,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.7276347379341891,SPY 200d trend -> TLT
+2021,"{'n': 150, 'band': 0.02, 'alt': 'TLT'}",0.680360066792008,SPY 200d trend -> TLT
+2022,"{'n': 150, 'band': 0.02, 'alt': 'TLT'}",0.72400678263525,SPY 200d trend -> TLT
+2023,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.5592969731799403,SPY 200d trend -> TLT
+2024,"{'n': 150, 'band': 0.02, 'alt': 'TLT'}",0.5969187403992838,SPY 200d trend -> TLT
+2025,"{'n': 150, 'band': 0.02, 'alt': 'TLT'}",0.6318588961199231,SPY 200d trend -> TLT
+2026,"{'n': 200, 'band': 0.02, 'alt': 'TLT'}",0.6301137804723547,SPY 200d trend -> TLT
+2004,"{'entry': 10, 'exit_rule': 'sma5', 'trend': True}",1.5232068263429321,RSI(2) swing SPY
+2005,"{'entry': 10, 'exit_rule': 'sma5', 'trend': True}",1.46763452127703,RSI(2) swing SPY
+2006,"{'entry': 5, 'exit_rule': 'sma5', 'trend': True}",1.4246785418419508,RSI(2) swing SPY
+2007,"{'entry': 5, 'exit_rule': 'sma5', 'trend': True}",1.445713616184821,RSI(2) swing SPY
+2008,"{'entry': 5, 'exit_rule': 'sma5', 'trend': True}",1.4772748199429846,RSI(2) swing SPY
+2009,"{'entry': 5, 'exit_rule': 'sma5', 'trend': True}",1.4472402608359616,RSI(2) swing SPY
+2010,"{'entry': 5, 'exit_rule': 'sma5', 'trend': True}",1.4431663154626524,RSI(2) swing SPY
+2011,"{'entry': 5, 'exit_rule': 'sma5', 'trend': True}",1.3766231453807514,RSI(2) swing SPY
+2012,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",1.0589272508920229,RSI(2) swing SPY
+2013,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",1.05467889360115,RSI(2) swing SPY
+2014,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",1.0424898871573653,RSI(2) swing SPY
+2015,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",1.0102277401132578,RSI(2) swing SPY
+2016,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9913999350530952,RSI(2) swing SPY
+2017,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.988832589794788,RSI(2) swing SPY
+2018,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9951768850278753,RSI(2) swing SPY
+2019,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9078474394264255,RSI(2) swing SPY
+2020,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8830692381099604,RSI(2) swing SPY
+2021,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8697375534021705,RSI(2) swing SPY
+2022,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9041053596660509,RSI(2) swing SPY
+2023,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8735432683737953,RSI(2) swing SPY
+2024,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.8716012721455351,RSI(2) swing SPY
+2025,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9197841893699874,RSI(2) swing SPY
+2026,"{'entry': 10, 'exit_rule': 'rsi70', 'trend': True}",0.9202519578741067,RSI(2) swing SPY
+2004,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.1657229091674446,RSI(2) swing QQQ
+2005,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.0926823199981532,RSI(2) swing QQQ
+2006,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'rsi70', 'trend': True}",1.087820653478522,RSI(2) swing QQQ
+2007,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'rsi70', 'trend': True}",1.0679090977685868,RSI(2) swing QQQ
+2008,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'rsi70', 'trend': True}",1.1323032544989498,RSI(2) swing QQQ
+2009,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.0800270763569622,RSI(2) swing QQQ
+2010,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.0681839459298639,RSI(2) swing QQQ
+2011,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.0568408088409023,RSI(2) swing QQQ
+2012,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",1.0216665187680818,RSI(2) swing QQQ
+2013,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9614039841215822,RSI(2) swing QQQ
+2014,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9263503715269418,RSI(2) swing QQQ
+2015,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9234256664489955,RSI(2) swing QQQ
+2016,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.9115212984022498,RSI(2) swing QQQ
+2017,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8938100865809758,RSI(2) swing QQQ
+2018,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8820035523950753,RSI(2) swing QQQ
+2019,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8340619356609882,RSI(2) swing QQQ
+2020,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8485787179008673,RSI(2) swing QQQ
+2021,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8152670026640663,RSI(2) swing QQQ
+2022,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8156551977778445,RSI(2) swing QQQ
+2023,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8360555031542125,RSI(2) swing QQQ
+2024,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8431730969442467,RSI(2) swing QQQ
+2025,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.8523971060035864,RSI(2) swing QQQ
+2026,"{'ticker': 'QQQ', 'entry': 5, 'exit_rule': 'sma5', 'trend': False}",0.847668442565439,RSI(2) swing QQQ
+2004,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",2.1632641230156557,RSI(2) swing ETF basket
+2005,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",2.115664269461459,RSI(2) swing ETF basket
+2006,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",2.0506772793353725,RSI(2) swing ETF basket
+2007,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",2.0476559245823194,RSI(2) swing ETF basket
+2008,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",1.8856150209559677,RSI(2) swing ETF basket
+2009,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",1.7650476593876476,RSI(2) swing ETF basket
+2010,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",1.6843512790315252,RSI(2) swing ETF basket
+2011,"{'entry': 5, 'slots': 5, 'exit_rule': 'sma5'}",1.5036583098507335,RSI(2) swing ETF basket
+2012,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.1629757484987415,RSI(2) swing ETF basket
+2013,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.1545317488325137,RSI(2) swing ETF basket
+2014,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.1553229393506916,RSI(2) swing ETF basket
+2015,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.1603293537350428,RSI(2) swing ETF basket
+2016,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.1683513877815828,RSI(2) swing ETF basket
+2017,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.149558263376851,RSI(2) swing ETF basket
+2018,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",1.1335151997252673,RSI(2) swing ETF basket
+2019,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.9934707935271117,RSI(2) swing ETF basket
+2020,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.9722483595234689,RSI(2) swing ETF basket
+2021,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.872326181983621,RSI(2) swing ETF basket
+2022,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8962646499347069,RSI(2) swing ETF basket
+2023,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8489663513770699,RSI(2) swing ETF basket
+2024,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8578689726260003,RSI(2) swing ETF basket
+2025,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.8887290224655237,RSI(2) swing ETF basket
+2026,"{'entry': 5, 'slots': 5, 'exit_rule': 'rsi70'}",0.9015242436655053,RSI(2) swing ETF basket
+2004,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.9286790917142066,"Sector momentum (top3, 6m, trend filter)"
+2005,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.8847512096922581,"Sector momentum (top3, 6m, trend filter)"
+2006,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.8857280042114072,"Sector momentum (top3, 6m, trend filter)"
+2007,"{'lookback': 6, 'top': 3, 'trend_filter': True}",0.8557326262596382,"Sector momentum (top3, 6m, trend filter)"
+2008,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.8576847820824358,"Sector momentum (top3, 6m, trend filter)"
+2009,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.8271607185179709,"Sector momentum (top3, 6m, trend filter)"
+2010,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.8798765130136138,"Sector momentum (top3, 6m, trend filter)"
+2011,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.84526807393785,"Sector momentum (top3, 6m, trend filter)"
+2012,"{'lookback': 6, 'top': 1, 'trend_filter': True}",0.7736955955424915,"Sector momentum (top3, 6m, trend filter)"
+2013,"{'lookback': 6, 'top': 1, 'trend_filter': True}",0.7741352618226223,"Sector momentum (top3, 6m, trend filter)"
+2014,"{'lookback': 6, 'top': 1, 'trend_filter': True}",0.7818358621933831,"Sector momentum (top3, 6m, trend filter)"
+2015,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7780321369510568,"Sector momentum (top3, 6m, trend filter)"
+2016,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.71197912881515,"Sector momentum (top3, 6m, trend filter)"
+2017,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7109789424498422,"Sector momentum (top3, 6m, trend filter)"
+2018,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7655194683041211,"Sector momentum (top3, 6m, trend filter)"
+2019,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7253971786153276,"Sector momentum (top3, 6m, trend filter)"
+2020,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7184212467322121,"Sector momentum (top3, 6m, trend filter)"
+2021,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7458157240805271,"Sector momentum (top3, 6m, trend filter)"
+2022,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7896155732319335,"Sector momentum (top3, 6m, trend filter)"
+2023,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7430749562391881,"Sector momentum (top3, 6m, trend filter)"
+2024,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.703912934573894,"Sector momentum (top3, 6m, trend filter)"
+2025,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7275575500044454,"Sector momentum (top3, 6m, trend filter)"
+2026,"{'lookback': 9, 'top': 4, 'trend_filter': True}",0.7245810138376568,"Sector momentum (top3, 6m, trend filter)"
+2004,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",1.046262365803829,Sector momentum -> TLT when risk-off
+2005,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",1.0639470240214333,Sector momentum -> TLT when risk-off
+2006,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",1.0775919111908727,Sector momentum -> TLT when risk-off
+2007,"{'lookback': 6, 'top': 3, 'alt': 'TLT'}",1.00770724118591,Sector momentum -> TLT when risk-off
+2008,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.9983030954811747,Sector momentum -> TLT when risk-off
+2009,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",1.0987153339318865,Sector momentum -> TLT when risk-off
+2010,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.9004820219403789,Sector momentum -> TLT when risk-off
+2011,"{'lookback': 6, 'top': 2, 'alt': 'TLT'}",0.9066300335129663,Sector momentum -> TLT when risk-off
+2012,"{'lookback': 6, 'top': 1, 'alt': 'TLT'}",0.8850912759348825,Sector momentum -> TLT when risk-off
+2013,"{'lookback': 6, 'top': 1, 'alt': 'TLT'}",0.8726169658872892,Sector momentum -> TLT when risk-off
+2014,"{'lookback': 6, 'top': 1, 'alt': 'TLT'}",0.8357436378294864,Sector momentum -> TLT when risk-off
+2015,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.8096720521776004,Sector momentum -> TLT when risk-off
+2016,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7519639224624296,Sector momentum -> TLT when risk-off
+2017,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7737455179888584,Sector momentum -> TLT when risk-off
+2018,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.8146842512433106,Sector momentum -> TLT when risk-off
+2019,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.805276439796749,Sector momentum -> TLT when risk-off
+2020,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7888141850497283,Sector momentum -> TLT when risk-off
+2021,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7983666597340418,Sector momentum -> TLT when risk-off
+2022,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.8334532502203098,Sector momentum -> TLT when risk-off
+2023,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7176723052214159,Sector momentum -> TLT when risk-off
+2024,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7185590399594327,Sector momentum -> TLT when risk-off
+2025,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7372714440189948,Sector momentum -> TLT when risk-off
+2026,"{'lookback': 9, 'top': 4, 'alt': 'TLT'}",0.7143525290952113,Sector momentum -> TLT when risk-off
 2004,{'lookback': 3},-inf,Dual momentum SPY/EFA/TLT
 2005,{'lookback': 3},-inf,Dual momentum SPY/EFA/TLT
-2006,{'lookback': 9},1.6420511097491335,Dual momentum SPY/EFA/TLT
-2007,{'lookback': 9},1.6251755266871768,Dual momentum SPY/EFA/TLT
-2008,{'lookback': 9},1.3532246424102357,Dual momentum SPY/EFA/TLT
-2009,{'lookback': 9},1.3324648091742362,Dual momentum SPY/EFA/TLT
-2010,{'lookback': 3},1.0799711027792867,Dual momentum SPY/EFA/TLT
-2011,{'lookback': 3},1.0407621901535895,Dual momentum SPY/EFA/TLT
-2012,{'lookback': 3},1.070188993768939,Dual momentum SPY/EFA/TLT
-2013,{'lookback': 3},1.0532929794979144,Dual momentum SPY/EFA/TLT
-2014,{'lookback': 3},1.0825673964058655,Dual momentum SPY/EFA/TLT
-2015,{'lookback': 3},1.0757523090273566,Dual momentum SPY/EFA/TLT
-2016,{'lookback': 3},1.0236176301210158,Dual momentum SPY/EFA/TLT
-2017,{'lookback': 3},0.9332041572014418,Dual momentum SPY/EFA/TLT
-2018,{'lookback': 3},0.9881544345310869,Dual momentum SPY/EFA/TLT
-2019,{'lookback': 3},0.9629984340201518,Dual momentum SPY/EFA/TLT
-2020,{'lookback': 3},0.9531168485045464,Dual momentum SPY/EFA/TLT
-2021,{'lookback': 3},0.9027061729694533,Dual momentum SPY/EFA/TLT
-2022,{'lookback': 3},0.9272365394611309,Dual momentum SPY/EFA/TLT
-2023,{'lookback': 3},0.7567156422702491,Dual momentum SPY/EFA/TLT
-2024,{'lookback': 3},0.785646312075642,Dual momentum SPY/EFA/TLT
-2025,{'lookback': 3},0.7888838535240239,Dual momentum SPY/EFA/TLT
-2026,{'lookback': 3},0.8111925610750688,Dual momentum SPY/EFA/TLT
-2004,"{'entry': 100, 'exit': 50}",0.5536874696308938,Donchian breakout SPY
-2005,"{'entry': 100, 'exit': 50}",0.5586446304971348,Donchian breakout SPY
-2006,"{'entry': 20, 'exit': 50}",0.4453274068093318,Donchian breakout SPY
-2007,"{'entry': 20, 'exit': 50}",0.49407534367209827,Donchian breakout SPY
-2008,"{'entry': 20, 'exit': 50}",0.43208930415297625,Donchian breakout SPY
-2009,"{'entry': 100, 'exit': 50}",0.3994317334420908,Donchian breakout SPY
-2010,"{'entry': 100, 'exit': 50}",0.4760193870979712,Donchian breakout SPY
-2011,"{'entry': 100, 'exit': 50}",0.4155773770388773,Donchian breakout SPY
-2012,"{'entry': 100, 'exit': 50}",0.41868295866483024,Donchian breakout SPY
-2013,"{'entry': 50, 'exit': 50}",0.42337540220491876,Donchian breakout SPY
-2014,"{'entry': 50, 'exit': 50}",0.4765077244724868,Donchian breakout SPY
-2015,"{'entry': 50, 'exit': 50}",0.4438171265106454,Donchian breakout SPY
-2016,"{'entry': 20, 'exit': 50}",0.42670499211407614,Donchian breakout SPY
-2017,"{'entry': 20, 'exit': 50}",0.4222213369937496,Donchian breakout SPY
-2018,"{'entry': 20, 'exit': 50}",0.4729262595235175,Donchian breakout SPY
-2019,"{'entry': 20, 'exit': 50}",0.46129229926261794,Donchian breakout SPY
-2020,"{'entry': 20, 'exit': 50}",0.4968059145484522,Donchian breakout SPY
-2021,"{'entry': 20, 'exit': 50}",0.5547965084346025,Donchian breakout SPY
-2022,"{'entry': 20, 'exit': 50}",0.6049703513048037,Donchian breakout SPY
-2023,"{'entry': 20, 'exit': 50}",0.5236129671154267,Donchian breakout SPY
-2024,"{'entry': 20, 'exit': 50}",0.562695849638696,Donchian breakout SPY
-2025,"{'entry': 20, 'exit': 50}",0.5833703084478457,Donchian breakout SPY
-2026,"{'entry': 20, 'exit': 50}",0.5942303746707451,Donchian breakout SPY
-2004,"{'n': 200, 'entry': 5}",0.7273474611372781,Trend + dip-buying SPY
-2005,"{'n': 200, 'entry': 5}",0.7088407289092147,Trend + dip-buying SPY
-2006,"{'n': 200, 'entry': 5}",0.6786605979438177,Trend + dip-buying SPY
-2007,"{'n': 200, 'entry': 5}",0.6998594388675025,Trend + dip-buying SPY
-2008,"{'n': 200, 'entry': 10}",0.6857833129324311,Trend + dip-buying SPY
-2009,"{'n': 200, 'entry': 10}",0.6845908909835535,Trend + dip-buying SPY
-2010,"{'n': 200, 'entry': 20}",0.6906369861016491,Trend + dip-buying SPY
-2011,"{'n': 200, 'entry': 20}",0.6730549967841394,Trend + dip-buying SPY
-2012,"{'n': 200, 'entry': 20}",0.661719027734056,Trend + dip-buying SPY
-2013,"{'n': 200, 'entry': 20}",0.678671024366755,Trend + dip-buying SPY
-2014,"{'n': 200, 'entry': 20}",0.7031615292258314,Trend + dip-buying SPY
-2015,"{'n': 200, 'entry': 20}",0.7075884068141908,Trend + dip-buying SPY
-2016,"{'n': 200, 'entry': 20}",0.6759608902859132,Trend + dip-buying SPY
-2017,"{'n': 200, 'entry': 20}",0.681210374632313,Trend + dip-buying SPY
-2018,"{'n': 200, 'entry': 20}",0.7168447065254739,Trend + dip-buying SPY
-2019,"{'n': 200, 'entry': 20}",0.6735238605087416,Trend + dip-buying SPY
-2020,"{'n': 200, 'entry': 20}",0.708289574392875,Trend + dip-buying SPY
-2021,"{'n': 200, 'entry': 20}",0.7061551915049334,Trend + dip-buying SPY
-2022,"{'n': 200, 'entry': 20}",0.7425950459824711,Trend + dip-buying SPY
-2023,"{'n': 200, 'entry': 20}",0.7069914437853616,Trend + dip-buying SPY
-2024,"{'n': 200, 'entry': 20}",0.7149402608141221,Trend + dip-buying SPY
-2025,"{'n': 200, 'entry': 20}",0.742636054960264,Trend + dip-buying SPY
-2026,"{'n': 200, 'entry': 20}",0.7506187686247788,Trend + dip-buying SPY
+2006,{'lookback': 9},1.6421900276230288,Dual momentum SPY/EFA/TLT
+2007,{'lookback': 9},1.6252795143023713,Dual momentum SPY/EFA/TLT
+2008,{'lookback': 9},1.3533035376888511,Dual momentum SPY/EFA/TLT
+2009,{'lookback': 9},1.3325289936137863,Dual momentum SPY/EFA/TLT
+2010,{'lookback': 3},1.0800229541866195,Dual momentum SPY/EFA/TLT
+2011,{'lookback': 3},1.0408072493251348,Dual momentum SPY/EFA/TLT
+2012,{'lookback': 3},1.07022769227844,Dual momentum SPY/EFA/TLT
+2013,{'lookback': 3},1.0533288068318567,Dual momentum SPY/EFA/TLT
+2014,{'lookback': 3},1.0826034588690032,Dual momentum SPY/EFA/TLT
+2015,{'lookback': 3},1.075786270183423,Dual momentum SPY/EFA/TLT
+2016,{'lookback': 3},1.0236492694364594,Dual momentum SPY/EFA/TLT
+2017,{'lookback': 3},0.9332335261402104,Dual momentum SPY/EFA/TLT
+2018,{'lookback': 3},0.9881826210060345,Dual momentum SPY/EFA/TLT
+2019,{'lookback': 3},0.9630250634129773,Dual momentum SPY/EFA/TLT
+2020,{'lookback': 3},0.9531422604016495,Dual momentum SPY/EFA/TLT
+2021,{'lookback': 3},0.9027291751184559,Dual momentum SPY/EFA/TLT
+2022,{'lookback': 3},0.9272585354605987,Dual momentum SPY/EFA/TLT
+2023,{'lookback': 3},0.7567362309193,Dual momentum SPY/EFA/TLT
+2024,{'lookback': 3},0.7856660113537656,Dual momentum SPY/EFA/TLT
+2025,{'lookback': 3},0.7889028012710335,Dual momentum SPY/EFA/TLT
+2026,{'lookback': 3},0.8112106737072415,Dual momentum SPY/EFA/TLT
+2004,"{'entry': 100, 'exit': 50}",0.666185168015156,Donchian breakout SPY
+2005,"{'entry': 100, 'exit': 50}",0.6695710083012631,Donchian breakout SPY
+2006,"{'entry': 100, 'exit': 50}",0.5524760361030646,Donchian breakout SPY
+2007,"{'entry': 100, 'exit': 50}",0.5987295533825117,Donchian breakout SPY
+2008,"{'entry': 100, 'exit': 50}",0.5394887183222181,Donchian breakout SPY
+2009,"{'entry': 100, 'exit': 50}",0.5328843581170079,Donchian breakout SPY
+2010,"{'entry': 100, 'exit': 50}",0.5997523893179761,Donchian breakout SPY
+2011,"{'entry': 100, 'exit': 50}",0.5298146316462942,Donchian breakout SPY
+2012,"{'entry': 100, 'exit': 50}",0.5281672305759192,Donchian breakout SPY
+2013,"{'entry': 100, 'exit': 50}",0.5081927418000746,Donchian breakout SPY
+2014,"{'entry': 50, 'exit': 50}",0.5514419250541728,Donchian breakout SPY
+2015,"{'entry': 50, 'exit': 50}",0.515721385608876,Donchian breakout SPY
+2016,"{'entry': 50, 'exit': 50}",0.49349123100030357,Donchian breakout SPY
+2017,"{'entry': 50, 'exit': 50}",0.46659846172744146,Donchian breakout SPY
+2018,"{'entry': 50, 'exit': 50}",0.5247141373816305,Donchian breakout SPY
+2019,"{'entry': 50, 'exit': 50}",0.509737484782328,Donchian breakout SPY
+2020,"{'entry': 20, 'exit': 50}",0.5370064513809877,Donchian breakout SPY
+2021,"{'entry': 20, 'exit': 50}",0.5933609033319492,Donchian breakout SPY
+2022,"{'entry': 20, 'exit': 50}",0.6421985385157234,Donchian breakout SPY
+2023,"{'entry': 100, 'exit': 50}",0.5695205586342453,Donchian breakout SPY
+2024,"{'entry': 20, 'exit': 50}",0.5997295331829637,Donchian breakout SPY
+2025,"{'entry': 20, 'exit': 50}",0.619846150074182,Donchian breakout SPY
+2026,"{'entry': 20, 'exit': 50}",0.6315292608760585,Donchian breakout SPY
+2004,"{'n': 200, 'entry': 5}",0.7979341690658985,Trend + dip-buying SPY
+2005,"{'n': 200, 'entry': 5}",0.7761158610528301,Trend + dip-buying SPY
+2006,"{'n': 200, 'entry': 5}",0.7433001898154629,Trend + dip-buying SPY
+2007,"{'n': 200, 'entry': 5}",0.7634127751775294,Trend + dip-buying SPY
+2008,"{'n': 200, 'entry': 5}",0.7377481285923634,Trend + dip-buying SPY
+2009,"{'n': 200, 'entry': 10}",0.7351511258859642,Trend + dip-buying SPY
+2010,"{'n': 200, 'entry': 10}",0.7335094638462357,Trend + dip-buying SPY
+2011,"{'n': 200, 'entry': 10}",0.7155501207372194,Trend + dip-buying SPY
+2012,"{'n': 200, 'entry': 20}",0.6945169719296445,Trend + dip-buying SPY
+2013,"{'n': 200, 'entry': 20}",0.7101575446045761,Trend + dip-buying SPY
+2014,"{'n': 200, 'entry': 20}",0.7337746236173827,Trend + dip-buying SPY
+2015,"{'n': 200, 'entry': 20}",0.7371570456883776,Trend + dip-buying SPY
+2016,"{'n': 200, 'entry': 20}",0.70436350743068,Trend + dip-buying SPY
+2017,"{'n': 200, 'entry': 20}",0.7087379183460327,Trend + dip-buying SPY
+2018,"{'n': 200, 'entry': 20}",0.7437127396734549,Trend + dip-buying SPY
+2019,"{'n': 200, 'entry': 20}",0.6997521690031013,Trend + dip-buying SPY
+2020,"{'n': 200, 'entry': 20}",0.7343209576149092,Trend + dip-buying SPY
+2021,"{'n': 200, 'entry': 20}",0.7303950723766299,Trend + dip-buying SPY
+2022,"{'n': 200, 'entry': 20}",0.7661337844911353,Trend + dip-buying SPY
+2023,"{'n': 200, 'entry': 20}",0.7310562945287993,Trend + dip-buying SPY
+2024,"{'n': 200, 'entry': 20}",0.738928083058679,Trend + dip-buying SPY
+2025,"{'n': 200, 'entry': 20}",0.7660086278093111,Trend + dip-buying SPY
+2026,"{'n': 200, 'entry': 20}",0.77417559716193,Trend + dip-buying SPY

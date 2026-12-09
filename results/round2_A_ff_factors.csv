@@ -1,0 +1,7 @@
+factor,1963-2026 ann. return,1963-2026 Sharpe,1963-1999 ann. return,1963-1999 Sharpe,2000-2026 ann. return,2000-2026 Sharpe,2010-2026 ann. return,2010-2026 Sharpe
+Market minus T-bills,0.0616,0.4662,0.0595,0.4564,0.0645,0.4787,0.1256,0.8737
+Small minus big (size),0.0163,0.2064,0.0182,0.2263,0.0138,0.1803,-0.0154,-0.1196
+Value minus growth,0.0301,0.3401,0.0386,0.4682,0.0187,0.2150,-0.0129,-0.0596
+Profitable minus unprofitable (quality),0.0268,0.3735,0.0193,0.3737,0.0370,0.4043,0.0142,0.2186
+Conservative minus aggressive investment,0.0271,0.4090,0.0292,0.4598,0.0243,0.3496,0.0008,0.0470
+Winners minus losers (momentum),0.0632,0.4975,0.1053,0.9147,0.0084,0.1413,0.0258,0.2636

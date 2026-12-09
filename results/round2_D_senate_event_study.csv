@@ -1,0 +1,5 @@
+days after disclosure,mean excess vs SPY,median,share beating SPY,t-stat (naive)
+21,0.0001,-0.0031,0.4745,0.0340
+63,0.0023,-0.0040,0.4736,0.5887
+126,0.0296,0.0000,0.4949,4.7011
+252,0.0782,0.0029,0.5051,7.2900

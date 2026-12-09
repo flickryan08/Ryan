@@ -1,0 +1,21 @@
+year,params,train_sharpe
+2007,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 6, 'top': 3, 'trend': True}",1.009351227297902
+2008,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 6, 'top': 3, 'trend': True}",0.9017436456192709
+2009,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 6, 'top': 3, 'trend': True}",0.8445173155587259
+2010,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 12, 'top': 3, 'trend': True}",0.933784311996275
+2011,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 12, 'top': 3, 'trend': True}",0.9445328187107297
+2012,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 12, 'top': 3, 'trend': True}",0.7674295506602883
+2013,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 12, 'top': 3, 'trend': True}",0.7383163409263098
+2014,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 12, 'top': 3, 'trend': True}",0.7433216199251048
+2015,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 6, 'top': 3, 'trend': True}",0.7368706080113133
+2016,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.6903231168646264
+2017,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.6878532262544179
+2018,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.7101247191721637
+2019,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.7024649455622087
+2020,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.6967379201321948
+2021,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.7426929805005373
+2022,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.7757515486820409
+2023,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.7131835926864517
+2024,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.7137924055691294
+2025,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.6945215124793579
+2026,"{'universe': ('IJR', 'IWN', 'IWO', 'MDY', 'RSP', 'VTV', 'VUG', 'IWD', 'IWF', 'SPHQ', 'QQQ', 'IWM', 'VBR'), 'lookback': 3, 'top': 1, 'trend': True}",0.6876021720791285

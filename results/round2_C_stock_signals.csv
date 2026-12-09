@@ -1,0 +1,9 @@
+strategy,CAGR,Sharpe,maxDD,trades,win_rate,avg_days,exposure,turnover_yr
+Equal-weight all 71 stocks (benchmark),0.1540,0.8877,-0.3584,71.0000,0.9014,2748.0000,0.9996,0.0917
+Momentum: top 20% by 12-1 month return,0.2298,0.8720,-0.5012,331.0000,0.5468,58.1148,0.9996,8.5777
+Momentum + SPY 200d trend filter,0.1764,0.8377,-0.3354,499.0000,0.4790,31.5912,0.8192,13.0695
+Short-term reversal: buy last week's losers,0.0705,0.3973,-0.5379,4416.0000,0.5643,8.7120,0.9996,57.7388
+Low volatility: calmest 20%,0.0853,0.6565,-0.2649,438.0000,0.5411,103.6096,0.9996,4.9240
+Earnings-gap-up drift,0.2393,0.8784,-0.5840,239.0000,0.6234,58.4477,0.9905,15.8358
+Earnings-gap-down bounce,-0.0153,0.1060,-0.6231,240.0000,0.5042,13.4042,0.5242,28.2237
+Buy & hold SPY,0.1419,0.8326,-0.3399,,,,,

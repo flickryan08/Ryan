@@ -1,0 +1,25 @@
+universe,n,cost_bps,strategy,CAGR,Sharpe,maxDD,avg_positions
+all 71,71,10,EW,0.1527,0.8813,-0.3584,
+all 71,71,10,momentum 12-1 top20%,0.2072,0.9464,-0.3271,
+all 71,71,10,gap-up drift 5%/2x/40d,0.2321,0.9308,-0.3518,5.7024
+all 71,71,25,EW,0.1527,0.8813,-0.3584,
+all 71,71,25,momentum 12-1 top20%,0.1976,0.9112,-0.3275,
+all 71,71,25,gap-up drift 5%/2x/40d,0.1873,0.7887,-0.3540,5.7024
+senate-picked names,58,10,EW,0.1435,0.8259,-0.3603,
+senate-picked names,58,10,momentum 12-1 top20%,0.1883,0.8674,-0.3110,
+senate-picked names,58,10,gap-up drift 5%/2x/40d,0.2328,0.8909,-0.3552,4.8079
+senate-picked names,58,25,EW,0.1435,0.8259,-0.3603,
+senate-picked names,58,25,momentum 12-1 top20%,0.1791,0.8336,-0.3113,
+senate-picked names,58,25,gap-up drift 5%/2x/40d,0.1896,0.7625,-0.3825,4.8079
+random S&P 500 names,13,10,EW,0.1900,1.0134,-0.3536,
+random S&P 500 names,13,10,momentum 12-1 top20%,0.1843,0.7792,-0.3760,
+random S&P 500 names,13,10,gap-up drift 5%/2x/40d,0.0539,0.3307,-0.4550,0.8945
+random S&P 500 names,13,25,EW,0.1900,1.0134,-0.3536,
+random S&P 500 names,13,25,momentum 12-1 top20%,0.1744,0.7472,-0.3816,
+random S&P 500 names,13,25,gap-up drift 5%/2x/40d,0.0378,0.2740,-0.4567,0.8945
+"all minus ['NVDA', 'MU', 'TSLA']",68,10,EW,0.1357,0.8129,-0.3583,
+"all minus ['NVDA', 'MU', 'TSLA']",68,10,momentum 12-1 top20%,0.1461,0.7689,-0.3059,
+"all minus ['NVDA', 'MU', 'TSLA']",68,10,gap-up drift 5%/2x/40d,0.1448,0.6679,-0.4634,5.1881
+"all minus ['NVDA', 'MU', 'TSLA']",68,25,EW,0.1357,0.8129,-0.3583,
+"all minus ['NVDA', 'MU', 'TSLA']",68,25,momentum 12-1 top20%,0.1368,0.7287,-0.3063,
+"all minus ['NVDA', 'MU', 'TSLA']",68,25,gap-up drift 5%/2x/40d,0.1034,0.5200,-0.4932,5.1881

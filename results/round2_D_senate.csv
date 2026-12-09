@@ -1,0 +1,8 @@
+strategy,start,end,CAGR,Sharpe,maxDD,trades,win_rate,exposure
+"Copy Senate buys, hold 21 days (public at trade+45d)",2014-03-03,2021-03-31,0.0635,0.4059,-0.4449,540.0000,0.5500,0.8201
+"Copy Senate buys, hold 63 days (public at trade+45d)",2014-03-03,2021-03-31,0.0858,0.5104,-0.4170,334.0000,0.6168,0.8632
+"Copy Senate buys, hold 126 days (public at trade+45d)",2014-03-03,2021-03-31,0.1229,0.7133,-0.3472,213.0000,0.6761,0.8694
+"Copy Senate buys, hold 252 days (public at trade+45d)",2014-03-03,2021-03-31,0.1278,0.7479,-0.3377,122.0000,0.7623,0.8694
+"Senate buys on the trade date, hold 63d (NOT tradable: lookahead)",2014-03-03,2021-03-31,0.0856,0.5194,-0.3817,334.0000,0.6317,0.8649
+Equal-weight same 71 stocks,2014-03-03,2021-03-31,0.1534,0.8551,-0.3584,,,
+Buy & hold SPY,2014-03-03,2021-03-31,0.1344,0.8049,-0.3399,,,

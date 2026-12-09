@@ -5,7 +5,9 @@ The end goal is a bot that trades through Robinhood; this repo is the research s
 
 ```
 pip install -r requirements.txt
-python -m backtest.run_all        # ~1 minute, writes results/
+python -m backtest.run_all        # round 1, ~1 minute, writes results/
+python -m backtest.round2         # round 2
+python -m backtest.round2_checks  # round 2 robustness checks
 ```
 
 * `backtest/data.py` — loads prices, approximates dividends
@@ -13,4 +15,6 @@ python -m backtest.run_all        # ~1 minute, writes results/
 * `backtest/strategies.py` — the strategies
 * `backtest/walkforward.py` — anchored walk-forward parameter selection
 * `backtest/run_all.py` — runs everything
-* `RESULTS.md` — findings
+* `backtest/round2.py`, `backtest/round2_checks.py` — factors, small caps, stock picking, congress trades
+* `RESULTS.md` — round 1 findings (ETF timing)
+* `RESULTS_ROUND2.md` — round 2 findings

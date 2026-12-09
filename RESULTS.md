@@ -1,11 +1,13 @@
-# Strategy backtest results
+# Strategy backtest results (round 1: ETF timing)
 
-**Bottom line:** over 2004 to Dec 2026, no strategy tested beat buy-and-hold SPY by a clear
-margin after costs. The best active strategy, **Trend + dip-buying SPY**, roughly *matched* SPY's
-return (10.5% vs 10.3% a year) with a much smaller worst drawdown (-32% vs -55%) and a better
-Sharpe (0.74 vs 0.62). Its edge is thin, it depends on low trading costs, and it trailed SPY
-from 2015 to 2026. The single most profitable thing in the test was simply holding QQQ
-(15.2% a year), but picking QQQ is itself hindsight, so treat that as a lucky draw, not a strategy.
+> Round 2 (stock picking, small caps, factors, congressional trades) is in
+> [RESULTS_ROUND2.md](RESULTS_ROUND2.md). Numbers below were re-run after cash was changed to earn
+> the T-bill rate instead of 0%.
+
+**Bottom line:** over 2004 to Dec 2026, no strategy tested beat buy-and-hold SPY after costs.
+The closest were **Dual momentum** (10.2% a year vs SPY's 10.3%) and **Trend + dip-buying SPY**
+(9.6%). Both had much smaller worst drawdowns (-38% and -32% vs -55%) and better Sharpe ratios.
+Holding QQQ returned 15.2% a year, but picking QQQ is hindsight.
 
 ## How it was tested
 
@@ -26,33 +28,37 @@ from 2015 to 2026. The single most profitable thing in the test was simply holdi
 
 | Strategy | CAGR | CAGR @15bps | Sharpe | Max DD | Trades | Win rate | Time invested | Years beating SPY |
 |---|---|---|---|---|---|---|---|---|
-| **Buy & hold SPY (benchmark)** | **10.3%** | 10.3% | 0.62 | -55% | 1 | – | 100% | – |
 | Buy & hold QQQ (hindsight pick) | 15.2% | 15.2% | 0.76 | -52% | 1 | – | 100% | 70% |
-| **Trend + dip-buying SPY** | **10.5%** | 7.7% | **0.74** | -32% | 150 | 58% | 83% | 22% |
+| **Buy & hold SPY (benchmark)** | **10.3%** | 10.3% | 0.62 | -55% | 1 | – | 100% | – |
 | Dual momentum SPY/EFA/TLT | 10.2% | 9.4% | 0.69 | -38% | 79 | 68% | 100% | 43% |
-| Sector momentum → TLT when risk-off | 8.8% | 8.1% | 0.61 | -30% | 236 | 58% | 100% | 39% |
-| Sector momentum (cash when risk-off) | 7.2% | 6.4% | 0.59 | -20% | 218 | 57% | 76% | 26% |
-| Donchian breakout SPY | 5.9% | 5.3% | 0.56 | -32% | 36 | 58% | 70% | 17% |
-| SPY 200-day trend → cash | 5.8% | 5.1% | 0.56 | -26% | 24 | 58% | 73% | 13% |
-| RSI(2) swing QQQ | 5.8% | 4.4% | 0.66 | -12% | 152 | 68% | 9% | 26% |
-| SPY 200-day trend → TLT | 5.3% | 4.8% | 0.42 | -43% | 50 | 54% | 100% | 17% |
-| RSI(2) swing ETF basket | 3.3% | 1.4% | 0.41 | -22% | 784 | 70% | 22% | 22% |
-| RSI(2) swing SPY | 3.2% | 0.9% | 0.49 | -16% | 199 | 75% | 15% | 13% |
+| Trend + dip-buying SPY | 9.6% | 7.9% | 0.70 | -32% | 141 | 56% | 82% | 22% |
+| Sector momentum → TLT when risk-off | 8.8% | 7.9% | 0.61 | -30% | 236 | 58% | 100% | 39% |
+| Sector momentum (cash when risk-off) | 7.4% | 6.8% | 0.61 | -20% | 217 | 57% | 76% | 26% |
+| SPY 200-day trend → cash | 6.2% | 6.0% | 0.59 | -25% | 24 | 58% | 73% | 13% |
+| RSI(2) swing QQQ | 6.0% | 4.6% | 0.74 | -12% | 142 | 69% | 9% | 35% |
+| Donchian breakout SPY | 5.6% | 5.2% | 0.56 | -25% | 34 | 59% | 64% | 17% |
+| SPY 200-day trend → TLT | 5.2% | 4.8% | 0.41 | -43% | 50 | 54% | 100% | 17% |
+| RSI(2) swing ETF basket | 4.3% | 2.5% | 0.69 | -15% | 977 | 69% | 14% | 26% |
+| RSI(2) swing SPY | 3.6% | 1.8% | 0.62 | -16% | 163 | 72% | 12% | 22% |
 
 Sub-periods (walk-forward CAGR):
 
 | | 2004–2014 | 2015–2026 |
 |---|---|---|
 | SPY | 7.5% | 12.9% |
-| Trend + dip-buying SPY | 9.2% | 11.6% |
+| Trend + dip-buying SPY | 7.2% | 11.8% |
 | Dual momentum | 14.1% | 6.6% |
 | Sector momentum → TLT | 9.5% | 8.0% |
+
+Note: the first version of this file (cash earning 0%) showed Trend + dip-buying at 10.5%.
+Giving cash a T-bill yield changed which settings the walk-forward picked, and the result fell to 9.6%.
+That sensitivity is itself a warning sign: the edge is not robust.
 
 ## What the strategies do
 
 * **Trend + dip-buying SPY:** hold SPY while it's above its 200-day average. Below it, sit in
   cash except for short bounce trades when RSI(2) drops under 5–20 (exit when price closes above
-  its 5-day average). Walk-forward settled on 200 days / RSI < 20.
+  its 5-day average).
 * **Dual momentum:** each month hold whichever of SPY or EFA (international) has the better
   trailing return; if neither is positive, hold TLT (long Treasuries).
 * **Sector momentum:** each month hold the top 1–4 of the 9 sector SPDRs by 3–12 month return;
@@ -65,14 +71,12 @@ Sub-periods (walk-forward CAGR):
 ## What this means for the bot
 
 1. **High win rate ≠ profit.** RSI(2) swing trades won 70–75% of the time and still earned
-   1–6% a year, because the money sits idle 85–90% of the time.
+   2–6% a year, because the money sits idle 85–90% of the time.
 2. **Trend filters mainly cut drawdowns, not boost returns.** Every timing strategy cut the
    worst loss from -55% to roughly -20% to -38%, but most gave up return in the 2010s–2020s bull market.
-3. **Costs matter.** Going from 5 to 15 bps per side knocks ~3 points a year off the dip-buying
+3. **Costs matter.** Going from 5 to 15 bps per side knocks ~2 points a year off the dip-buying
    strategy. Fills near the open with limit orders would be important.
-4. A realistic next step is the trend + dip-buying rules with **modest leverage or a growth tilt
-   (e.g. QQQ instead of SPY)** on the risk-on side, since its lower drawdown leaves room for it.
-   That needs its own walk-forward test before trusting it.
+4. The growth-tilt idea (trend + dip-buying on QQQ) was tested in round 2; see RESULTS_ROUND2.md.
 
 ## Limitations (read these)
 

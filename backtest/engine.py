@@ -5,7 +5,7 @@ Timing convention (no lookahead):
   * Orders fill at the OPEN of day t+1.
   * Overnight (close t -> open t+1) the old position W[t-1] is held; intraday on t+1
     the new position W[t] is held.
-  * Unallocated weight sits in cash earning 0%.
+  * Unallocated weight sits in cash earning the T-bill rate (panel['cash']), if provided.
   * Costs: `cost_bps` per side on every unit of weight traded (spread + slippage;
     Robinhood charges no commission but you still pay the spread).
 """
@@ -45,7 +45,9 @@ def run(panel: dict, W: pd.DataFrame, cost_bps: float = 5.0) -> Result:
     port_carry = (w_exec * car).sum(axis=1)
     turnover = (w_exec - w_prev).abs().sum(axis=1)
     cost = turnover * cost_bps / 1e4
-    ret = (1 + port_gap) * (1 + port_intra) - 1 + port_carry - cost
+    cash = panel.get("cash")
+    cash_ret = 0.0 if cash is None else (1 - w_exec.sum(axis=1)).clip(lower=0) * cash.reindex(close.index).fillna(0.0)
+    ret = (1 + port_gap) * (1 + port_intra) - 1 + port_carry + cash_ret - cost
 
     trades = _trades(w_exec, w_prev, gap, intra, car, cost_bps)
     return Result(ret, W, trades, turnover)
